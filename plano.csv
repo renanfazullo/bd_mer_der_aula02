@@ -1,0 +1,4 @@
+id_plano,nome,tipo,valor_mensal,cobertura
+1,pet basico,basico,  40.90 ,consultas e vacinacao
+2,pet completo,completo,  89.90 ,consultas. exames e vacinacao
+3,pet premium,premium,  129.90 ,consultas. exames. vacinacao. e procedimentos

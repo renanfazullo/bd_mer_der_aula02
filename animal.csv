@@ -1,0 +1,6 @@
+id_animal,id_cliente,id_plano,nome,especie,raca,data_nasc
+1,1,1,Luna,canina,shih-tzu,30/04/2021
+2,1,2,Mimi,felina,siames,22/08/2020
+3,2,1,Thor,canina,golden retriver,03/11/2019
+4,3,3,Nina,felina,persa,15/02/2022
+5,4,2,Max,canina,poodle,30/06/2022
